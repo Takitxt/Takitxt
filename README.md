@@ -4,72 +4,13 @@
 `@Takitxt` · he/him · [takitxt.vercel.app](https://takitxt.vercel.app/)
 
 ---
-## Contents
-
-[Projects](#Projects) · [Open source](#open-source) · [Technologies](#technologies) · [Contact](#contact)
-
----
-
-## Projects
-
-1. Chatty - Realtime chat app using Socket.io ( like Whatsapp ): 
-- Chat App is a real-time messaging platform that enables users to send and receive messages instantly.
-- You can check out the repo readme.md for more info : https://github.com/Takitxt/chat_app
 
 
 
----
-
-## Open source
 
 ### `AOSSIE-Org/PictoPy` — contributor
 
-A desktop image gallery with a privacy-first approach: it detects objects and
-clusters faces.
 
-| | |
-| :-- | :-- |
-| Pull requests merged | **9** |
-| Reverted | **0** |
-| Currently open | **1** |
-| Review comments on those PRs | **112** |
-| Review outcome | 8 approved · 1 merged after changes requested |
-| First merge | 16 July 2026 |
-| Most recent merge | 23 August 2026 |
-| Areas touched | indexing · YOLO model management · folder management · semantic search · UI · docs |
-
-**Trajectory.** Four of the nine carried `good first issue` — three in July and one
-on 4 August, spanning the opening nineteen days. Both `backend` PRs came later:
-[#1447](https://github.com/AOSSIE-Org/PictoPy/pull/1447) (a stale async state that
-hung semantic search) and
-[#1464](https://github.com/AOSSIE-Org/PictoPy/pull/1464) (serial indexing made
-parallel). Getting from the first merge to the indexing work took thirty-two days.
-
----
-
-## Technologies
-
-Only what is demonstrable from the repositories and merged PRs above. Each icon links to the tech's own site.
-
-<div align="center">
-
-<a href="https://developer.mozilla.org/docs/Web/JavaScript" title="JavaScript"><img src="https://cdn.simpleicons.org/javascript/00D4FF" width="42" height="42" alt="JavaScript"></a>&nbsp;&nbsp;
-<a href="https://www.python.org" title="Python"><img src="https://cdn.simpleicons.org/python/00D4FF" width="42" height="42" alt="Python"></a>&nbsp;&nbsp;
-<a href="https://isocpp.org" title="C++"><img src="https://cdn.simpleicons.org/cplusplus/00D4FF" width="42" height="42" alt="C++"></a>&nbsp;&nbsp;
-<a href="https://react.dev" title="React"><img src="https://cdn.simpleicons.org/react/00D4FF" width="42" height="42" alt="React"></a>&nbsp;&nbsp;
-<a href="https://nodejs.org" title="Node.js"><img src="https://cdn.simpleicons.org/nodedotjs/00D4FF" width="42" height="42" alt="Node.js"></a>&nbsp;&nbsp;
-<a href="https://expressjs.com" title="Express"><img src="https://cdn.simpleicons.org/express/00D4FF" width="42" height="42" alt="Express"></a>&nbsp;&nbsp;
-<a href="https://socket.io" title="Socket.IO"><img src="https://cdn.simpleicons.org/socketdotio/00D4FF" width="42" height="42" alt="Socket.IO"></a>&nbsp;&nbsp;
-<a href="https://www.mongodb.com" title="MongoDB"><img src="https://cdn.simpleicons.org/mongodb/00D4FF" width="42" height="42" alt="MongoDB"></a>&nbsp;&nbsp;
-<a href="https://vercel.com" title="Vercel"><img src="https://cdn.simpleicons.org/vercel/00D4FF" width="42" height="42" alt="Vercel"></a>
-
-</div>
-
-
-<!-- FILL: this section is deliberately conservative. Add an icon only for things you
-     have shipped with — an interviewer will ask about every entry here. -->
-
----
 
 
 ## Contact
